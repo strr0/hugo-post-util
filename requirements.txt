@@ -1,0 +1,4 @@
+pdfminer.six
+pypdf
+pyyaml
+markdown-it-py
